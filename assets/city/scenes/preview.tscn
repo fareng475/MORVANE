@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/city/scenes/city.tscn" id="c"]
+[ext_resource type="Script" path="res://assets/city/scripts/inspect_camera.gd" id="s"]
+
+[node name="Preview" type="Node3D"]
+
+[node name="City" parent="." instance=ExtResource("c")]
+
+[node name="InspectCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.96891, -0.01237, 0.24709, 0, 0.99875, 0.04998, -0.2474, -0.04843, 0.9677, 6, 1.75, 30)
+fov = 72.0
+far = 450.0
+current = true
+script = ExtResource("s")

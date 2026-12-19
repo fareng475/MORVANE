@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "cloth_blue"
+albedo_color = Color(0.212, 0.329, 0.439, 1)
+roughness = 0.95
+metallic = 0.0

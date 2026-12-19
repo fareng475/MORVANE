@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/city/models/nature/flowers.glb" id="m"]
+
+[node name="flowers" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("m")]
+
