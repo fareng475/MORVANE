@@ -17,6 +17,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Get project from release
+        run: |
+          set -euo pipefail
+          curl -fL -o /tmp/p.zip https://github.com/fareng475/MORVANE/releases/download/v0.2.0/MORVANE_v0.2_Project.zip
+          unzip -q /tmp/p.zip -d /tmp/p
+          FILE=$(find /tmp/p -name project.godot -print -quit)
+          test -n "$FILE" || { echo "project.godot not found"; exit 1; }
+          cp -a "$(dirname "$FILE")"/. .
+          mkdir -p .godot/editor
+          chmod -R u+rwX .
+          ls -a
+          test -f export_presets.cfg || { echo "export_presets.cfg not found"; exit 1; }
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
