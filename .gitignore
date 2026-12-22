@@ -1,7 +1,0 @@
-.godot/
-build/
-*.apk
-*.aab
-*.idsig
-.import/
-export_credentials.cfg
