@@ -1,8 +1,0 @@
-[gd_scene load_steps=2 format=3]
-
-[ext_resource type="PackedScene" path="res://assets/city/models/ground/ground_1_4.glb" id="m"]
-
-[node name="ground_1_4" type="Node3D"]
-
-[node name="Model" parent="." instance=ExtResource("m")]
-

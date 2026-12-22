@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "paint_blue"
-albedo_color = Color(0.180, 0.306, 0.471, 1)
-roughness = 0.45
-metallic = 0.2
